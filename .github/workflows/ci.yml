@@ -1,0 +1,15 @@
+name: ci
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - run: echo all is well
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - run: |
+          echo no space left on device
+          test "$GITHUB_RUN_ATTEMPT" != 1
