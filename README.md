@@ -1,0 +1,1 @@
+A shop for test_it_is_merged_by_itself
