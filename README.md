@@ -1,0 +1,1 @@
+A shop for test_somebody_pushes_closes_and_deletes
